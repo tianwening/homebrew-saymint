@@ -8,14 +8,12 @@ cask "saymint" do
   on_arm do
     sha256 "3407cbec2680485c222904dfd2608b3d5028a9e9ed0f64fc9a3f051d558fb704"
 
-    url "https://github.com/tianwening/saymint-releases/releases/download/v1.0.2/SayMint-1.0.2-arm64.dmg",
-        verified: "github.com/tianwening/saymint-releases/"
+    url "https://github.com/tianwening/saymint-releases/releases/download/v1.0.2/SayMint-1.0.2-arm64.dmg"
   end
   on_intel do
     sha256 "e2052ba47a60cb689591e4bf8e372284c1df41996783fcdd1bb3fc7aef99f686"
 
-    url "https://github.com/tianwening/saymint-releases/releases/download/v1.0.2/SayMint-1.0.2-x64.dmg",
-        verified: "github.com/tianwening/saymint-releases/"
+    url "https://github.com/tianwening/saymint-releases/releases/download/v1.0.2/SayMint-1.0.2-x64.dmg"
   end
 
   name "SayMint"
@@ -28,7 +26,7 @@ cask "saymint" do
     regex %r{/releases/download/v(\d+(?:\.\d+)+)/SayMint}i
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SayMint.app"
 
